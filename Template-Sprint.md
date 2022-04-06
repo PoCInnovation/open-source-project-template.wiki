@@ -1,23 +1,25 @@
-# Overall
+# Sprint [x]
 
-## Objective
+## Overall
+
+### Objective
 
 [Explain here the objective of the sprint]
 
-## Timeline
+### Timeline
 
-### Duration
+#### Duration
 
 - [ ] 1 week
 - [ ] 2 weeks
 - [ ] 3 weeks
 
-### Date
+#### Date
 
 - Start date : [dd/mm/yyyy]
 - End date : [dd/mm/yyyy]
 
-## Validation
+### Validation
 
 - [ ] Clear objective
 - [ ] Consistent objective
@@ -25,25 +27,25 @@
 - [ ] Clear tasks
 - [ ] Sprint approved
 
-# Monitoring
+## Monitoring
 
-## Week 1
+### Week 1
 
 [Detail this week's report]
 
-## Week 2
+### Week 2
 
 [Detail this week's report]\
 [If this sprint's duration is less than 2 weeks, please delete this section]
 
-## Week 3
+### Week 3
 
 [Detail this week's report]\
 [If this sprint's duration is less than 3 weeks, please delete this section]
 
-# Final Report
+## Final Report
 
-## Checklist
+### Checklist
 
 - [ ] Objective fulfilled
 - [ ] README.md and other relevant documents (guide, ...) updated
@@ -51,12 +53,12 @@
 - [ ] Release created
 - [ ] Successful Sprint
 
-## Successful
+### Successful
 
 [Detail here why this sprint was successful]\
 [If it wasn't, please delete this section]
 
-## Unsuccessful
+### Unsuccessful
 
 [Detail here why this sprint wasn't successful]\
 [If it was, please delete this section]
